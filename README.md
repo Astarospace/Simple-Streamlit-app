@@ -72,7 +72,7 @@ Starts from the cleaned dataset and produces a separate preprocessed dataset:
 ### Bonus Features
 - Automatic data quality report.
 - Dashboard data quality score (0–100) based on missing cells, duplicates, IQR outliers, and constant columns. Applied to `raw_df` and `clean_df`.
-- PDF report generation.
+- PDF report generation on cleaned dataset.
 - Advanced interactive filtering.
 - Modular code architecture.
 - Automatic data type detection.
@@ -185,7 +185,7 @@ Streamlit will open the application in your browser. If it does not open automat
 5. Explore statistics and relationships in **Exploratory Data Analysis**.
 6. Create charts in **Visualization**.
 7. Apply encodings and scaling in **Data Preprocessing**.
-8. Download cleaned/preprocessed data and the PDF report in **Export & Download**.
+8. Download cleaned/preprocessed data and the PDF report on the cleaned data in **Export & Download**.
 
 Use the sidebar filters on analysis pages (and Export for the report) to focus on specific rows without changing the underlying cleaned dataset.
 
