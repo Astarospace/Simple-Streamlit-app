@@ -58,8 +58,7 @@ def render(filtered_df):
                 return
             x = st.selectbox("Numeric column", numeric_cols, key=f"{key_prefix}_x")
             bins = st.slider("Bins", 5, 100, 30, key=f"{key_prefix}_bins")
-            color = st.selectbox("Optional group", group_options, key=f"{key_prefix}_color")
-            fig = charts.histogram_chart(df, x, bins, None if color == "None" else color)
+            fig = charts.histogram_chart(df, x, bins)
 
         elif chart_type == "Bar Chart":
             if not category_cols:
